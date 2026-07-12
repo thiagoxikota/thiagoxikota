@@ -1,0 +1,15 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Xikota mark rotating between the kanji ta (rice field) and the letter X">
+  <style>
+    .spin { transform-origin: 120px 120px; animation: taX 11s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+    @keyframes taX { 0% { transform: rotate(0deg); } 36% { transform: rotate(0deg); } 48% { transform: rotate(45deg); } 86% { transform: rotate(45deg); } 98% { transform: rotate(0deg); } 100% { transform: rotate(0deg); } }
+    @media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
+  </style>
+  <g class="spin">
+    <g transform="translate(120 120) scale(0.14526) translate(-403.16 -607.12)">
+      <path d="M276.803 666.146C308.044 634.905 308.044 584.252 276.803 553.01L85.6611 361.869C32.0116 429.942 0 515.864 0 609.264C0 702.824 32.1229 788.88 85.9395 857.009L276.803 666.146Z" fill="#dc000c"/>
+      <path d="M471.188 736.476C439.947 705.234 389.294 705.234 358.052 736.476L166.911 927.617C234.984 981.267 320.906 1013.28 414.306 1013.28C507.866 1013.28 593.922 981.155 662.051 927.339L471.188 736.476Z" fill="#dc000c"/>
+      <path d="M529.518 547.994C498.276 579.236 498.276 629.889 529.518 661.131L720.659 852.271C774.309 784.198 806.32 698.276 806.32 604.877C806.32 511.317 774.197 425.261 720.381 357.132L529.518 547.994Z" fill="#dc000c"/>
+      <path d="M346.038 477.759C377.28 509 427.933 509 459.175 477.759L650.315 286.617C582.242 232.968 496.32 200.956 402.921 200.956C309.361 200.956 223.304 233.079 155.176 286.896L346.038 477.759Z" fill="#dc000c"/>
+    </g>
+  </g>
+</svg>
