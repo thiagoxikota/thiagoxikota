@@ -111,7 +111,7 @@ def shape_to_path(font_path, text, size_px, tracking_em=0.0):
 
 # ── text pieces ──────────────────────────────────────────────────
 NAME = "Thiago Xikota"
-KICKER = "SENIOR PRODUCT DESIGNER · FOUNDER, XIKOTA DESIGN"
+KICKER = "AI PRODUCT DESIGNER · FOUNDER, XIKOTA DESIGN"
 TAG_PT = "Ferramentas mudam. Princípios permanecem."
 TAG_EN = "Tools change. Principles remain."
 TAG_JA = "ツールは変わる。原則は残る。"
@@ -168,7 +168,7 @@ def hero_svg(dark: bool) -> str:
         for i, (k, (dx, dy)) in enumerate(
             {"west": (1, 0), "east": (-1, 0), "north": (0, 1), "south": (0, -1)}.items())
     )
-    return f'''<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Thiago Xikota. Senior Product Designer, founder of Xikota Design. Ferramentas mudam. Princípios permanecem. (Tools change. Principles remain.)">
+    return f'''<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Thiago Xikota. AI Product Designer, founder of Xikota Design. Ferramentas mudam. Princípios permanecem. (Tools change. Principles remain.)">
   <style>
     .petal {{ transform-box: fill-box; transform-origin: center; }}
     {slide_css}

@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Thiago Xikota. Senior Product Designer, founder of Xikota Design. Ferramentas mudam. Princípios permanecem. (Tools change. Principles remain.)">
+  <img src="assets/hero-light.svg" width="100%" alt="Thiago Xikota. AI Product Designer, founder of Xikota Design. Ferramentas mudam. Princípios permanecem. (Tools change. Principles remain.)">
 </picture>
 
 <p>
@@ -16,7 +16,7 @@
 
 </div>
 
-Senior Product Designer and founder of **[Xikota Design](https://xikota.design)**, a design studio and mentorship practice based in Florianópolis, Brazil. Researcher at **Lemme**, the design, media and knowledge lab of UFSC's graduate Design program. Brazilian-Japanese, yonsei (fourth generation).
+AI Product Designer and founder of **[Xikota Design](https://xikota.design)**, a design studio and mentorship practice based in Florianópolis, Brazil. Researcher at **Lemme**, the design, media and knowledge lab of UFSC's graduate Design program. Brazilian-Japanese, yonsei (fourth generation).
 
 Everything I make sits on one thesis: as AI accelerates execution, the designer's value moves to understanding problems, specifying solutions and validating results. I design products, research how generative AI reshapes interface design, mentor designers, and write about what remains when the tools change.
 
