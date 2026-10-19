@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Thiago Xikota. AI Product Designer, founder of Xikota Design. Ferramentas mudam. Princípios permanecem. (Tools change. Principles remain.)">
+  <img src="assets/hero-light.svg" width="100%" alt="Thiago Xikota. Forward Deployed Product Designer specializing in AI, founder of Xikota Design. Ferramentas mudam. Princípios permanecem. (Tools change. Principles remain.)">
 </picture>
 
 <p>
@@ -16,9 +16,11 @@
 
 </div>
 
-AI Product Designer and founder of **[Xikota Design](https://xikota.design)**, a design studio and mentorship practice based in Florianópolis, Brazil. Researcher at **Lemme**, the design, media and knowledge lab of UFSC's graduate Design program. Brazilian-Japanese, yonsei (fourth generation).
+I'm a **Forward Deployed Product Designer specializing in AI**, based in Florianópolis, Brazil. I work with founders, product teams and engineers to understand a problem, design the experience and carry it through implementation.
 
-Everything I make sits on one thesis: as AI accelerates execution, the designer's value moves to understanding problems, specifying solutions and validating results. I design products, research how generative AI reshapes interface design, mentor designers, and write about what remains when the tools change.
+At **[Zyla](https://thiagoxikota.com/projects/zyla)**, I designed and implemented workout-sharing stickers in React Native. My first delivery reached iOS and Android in under two weeks; the catalogue grew to 14 models. I also researched and designed the GPS recorder, which engineering implemented from my handoff.
+
+I founded **[Xikota Design](https://xikota.design)**, the design and build studio, and research AI-assisted interface design at **Lemme/UFSC**. Brazilian-Japanese, yonsei (fourth generation). My work connects specification, design decisions, code and review. The cases show which parts I built and where I worked with engineering.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg">
@@ -32,7 +34,7 @@ Two named concepts run through the work: **Structural Convergence**, the drift t
 
 | Paper | Venue | Status |
 |:--|:--|:--|
-| [Structural Convergence in AI-Generated Media](https://www.thinkmind.org/library/AIMEDIA/AIMEDIA_2026/aimedia_2026_2_130_40099.html) | AIMEDIA 2026 (IARIA), Nice | Published |
+| [Structural Convergence in AI-Generated Media](https://www.thinkmind.org/library/AIMEDIA/AIMEDIA_2026/aimedia_2026_2_130_40099.html) | AIMEDIA 2026 (IARIA), Nice | Published; Best Paper Award (co-authored paper) |
 | Designing Against Defaults: Prompt-Side Control Strategies for AI-Assisted Interface Prototyping | AID 2026, Seoul | Under review |
 | [Bold vs DSGov: comparative accessibility audit of Brazil's public design systems, 277 WCAG 2.1 AA non-conformities documented with six tools](https://repositorio.ufsc.br/handle/123456789/270866) | UFSC, undergraduate thesis | [Deposited](https://doi.org/10.5281/zenodo.17740734), grade 10/10 |
 
@@ -45,9 +47,21 @@ Two named concepts run through the work: **Structural Convergence**, the drift t
 
 ## Experience
 
-- **Wellhub** · Global Product Designer · end-to-end journeys and accessibility (WCAG 2.1 AA) on a wellbeing platform serving about 50 million users across 18 countries
-- **Laboratório Bridge (UFSC/MEC)** · UX/UI for Jornada do Estudante, a federal education platform with 14 million users, building with the Bold design system
-- **Multidrop** · Lead Product Designer and only designer at a German startup; user activation grew from 25% to 50%
+- **Xikota Design** · Forward Deployed Product Designer and founder · design and build projects, with AI agents under specification and human review
+- **Zyla** · Forward Deployed Product Designer · June to October 2026, through Xikota Design · React Native sticker interfaces, GPS design and engineering handoff, integration recovery states
+- **Wellhub** · Global Product Designer · product journeys and accessibility with product and engineering teams on a platform with over 5 million subscribers across 18 countries
+- **Multidrop** · Lead Product Designer · product responsibilities and mentoring a junior designer; onboarding abandonment fell from 50% to 25% (3,100 users, 30-day window)
+- **Laboratório Bridge (UFSC/MEC)** · UX/UI Designer · flows and accessibility for Jornada do Estudante, a federal education platform with 14 million users
+
+## What I bring to product teams
+
+| Capability | Concrete evidence |
+|:--|:--|
+| Product design through implementation | Zyla sticker interfaces designed and built in React Native |
+| Technical research and specifications | Zyla GPS research using code, platform documentation and competing products; engineering implemented the recorder |
+| Product decisions and collaboration | Multidrop's two user contexts in one product, design system and activation work |
+| AI-assisted interface design | Published research on Specification Literacy and structural convergence; AI agents used under human review |
+| Accessibility and systems | Bold vs DSGov audit; product work at Bridge and Wellhub; open-source Touch Grass |
 
 ## Open source
 
