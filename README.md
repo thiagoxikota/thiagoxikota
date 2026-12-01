@@ -36,11 +36,11 @@ Two named concepts run through the work: **Structural Convergence**, the drift t
 |:--|:--|:--|
 | [Structural Convergence in AI-Generated Media](https://www.thinkmind.org/library/AIMEDIA/AIMEDIA_2026/aimedia_2026_2_130_40099.html) | AIMEDIA 2026 (IARIA), Nice | Published; Best Paper Award (co-authored paper) |
 | Designing Against Defaults: Prompt-Side Control Strategies for AI-Assisted Interface Prototyping | AID 2026, Seoul | Under review |
-| [Bold vs DSGov: comparative accessibility audit of Brazil's public design systems, 277 WCAG 2.1 AA non-conformities documented with six tools](https://repositorio.ufsc.br/handle/123456789/270866) | UFSC, undergraduate thesis | [Deposited](https://doi.org/10.5281/zenodo.17740734), grade 10/10 |
+| Bold vs DSGov: comparative accessibility audit of Brazil's public design systems. 277 unique Axe DevTools findings (75 Bold, 202 DSGov), deduplicated by rule and first selector; includes best-practice and WCAG 2.2 target-size items. Supported by Lighthouse, WAVE and an eMAG checklist. | UFSC, undergraduate thesis | [Thesis](https://repositorio.ufsc.br/handle/123456789/270866), grade 10/10 · [Raw 2025 audit data (Zenodo)](https://doi.org/10.5281/zenodo.17740734) |
 
 ## The book
 
-**Design na Era da IA** (Design in the AI Era) · Casa do Código, in production. A book about what happens to the designer's role when execution gets cheap, written on the same spine as the research.
+**Design na era da IA** (Design in the AI Era) · Casa do Código, in production. A book about what happens to the designer's role when execution gets cheap, written on the same spine as the research.
 
 > O cursor continua piscando. Agora ele espera a sua especificação.
 > *The cursor is still blinking. Now it waits for your specification.*
@@ -50,7 +50,7 @@ Two named concepts run through the work: **Structural Convergence**, the drift t
 - **Xikota Design** · Forward Deployed Product Designer and founder · design and build projects, with AI agents under specification and human review
 - **Zyla** · Forward Deployed Product Designer · June to October 2026, through Xikota Design · React Native sticker interfaces, GPS design and engineering handoff, integration recovery states
 - **Wellhub** · Global Product Designer · product journeys and accessibility with product and engineering teams on a platform with over 5 million subscribers across 18 countries
-- **Multidrop** · Lead Product Designer · product responsibilities and mentoring a junior designer; onboarding abandonment fell from 50% to 25% (3,100 users, 30-day window)
+- **Multidrop** · Lead Product Designer · product responsibilities and mentoring a junior designer; onboarding abandonment fell from 50% to 25% (3,100 users, 30-day window); 0 to 100 paying customers
 - **Laboratório Bridge (UFSC/MEC)** · UX/UI Designer · flows and accessibility for Jornada do Estudante, a federal education platform with 14 million users
 
 ## What I bring to product teams
@@ -93,7 +93,7 @@ Vermilion is the color of the hanko, the personal seal used as a signature.</p>
 
 <p>Work and collaboration: <b><a href="https://www.linkedin.com/in/thiagoxikota/">LinkedIn</a></b></p>
 
-<p><b>Notas de Produto</b>: research notes on how AI is changing design. Method, not news.<br>
-Subscribe at <b><a href="https://xikota.design">xikota.design</a></b></p>
+<p><b>AI Product Club</b>: research notes on how AI is changing design. Method, not news.<br>
+Subscribe at <b><a href="https://xikota.ai/#newsletter">xikota.ai</a></b></p>
 
 </div>
