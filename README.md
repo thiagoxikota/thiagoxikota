@@ -40,7 +40,7 @@ Two named concepts run through the work: **Structural Convergence**, the drift t
 
 ## The book
 
-**Design na era da IA** (Design in the AI Era) · Casa do Código, in production. A book about what happens to the designer's role when execution gets cheap, written on the same spine as the research.
+**Design na era da IA** (Design in the AI Era) · Casa do Código, published in 2026. A book about what happens to the designer's role when execution gets cheap, written on the same spine as the research.
 
 > O cursor continua piscando. Agora ele espera a sua especificação.
 > *The cursor is still blinking. Now it waits for your specification.*
